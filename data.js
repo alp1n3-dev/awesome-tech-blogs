@@ -1,4 +1,5 @@
 module.exports = [
+  {name:'Kyorenka AI Insight',description:'The latest AI tech and AI incidents, made easy to understand.',url:'https://aien.kyorenka.com',twitter:'',tags:['AI','Technology']},
   {
     name: 'Abhijit Sarode',
     description: 'At the intersection of Fullstack, Competitive Programming & Mathematics',
